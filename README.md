@@ -1,17 +1,26 @@
-# Welcome to DX-SMART's GitHub
-DX-SMART focuses on the R&D and resource sharing of IoT wireless modules, providing developers with complete module data packages, development guides and technical support.
-Thank you for choosing DX-SMART products.
-If you encounter any issues during use, please contact our support team before leaving feedback. We are committed to providing you with professional and timely technical support to ensure the best experience.
 
-Your satisfaction is our top priority.
+
+# Welcome to ConkMile
+
+ConkMile specializes in IoT wireless modules and connectivity solutions. We provide developers with product documentation, technical resources, development guides, and support to help bring their projects from concept to reality.
+
+Thank you for choosing ConkMile products. If you have any questions or need technical assistance, please contact our support team. We are committed to providing professional and timely support to help you get the most out of our products.
+
+Your feedback and satisfaction matter to us.
+
+## Contact Us
 
 - 📧 Email: [manager@szdx-smart.com](mailto:manager@szdx-smart.com)
 - 💬 WhatsApp: +86 15798463070
 - 🌐 Website: [en.szdx-smart.com](https://en.szdx-smart.com/)
-- YouTube Official Channel: https://www.youtube.com/@DX-SMART
+- ▶️ YouTube: [ConkMile Official Channel](https://www.youtube.com/@DX-SMART)
 
 ---
 
-## 📦 Module Repository
-Click the link below to access the corresponding module resource package:
-- [dxibeacon-v1.0.0](https://github.com/ConkMile/dxibeacon-v1.0): dxibeacon-v1.0.0
+## Product Documentation
+
+Browse our GitHub repositories to find product documentation, development resources, and technical guides.
+
+- [Android-DXibeacon-SDK](https://github.com/ConkMile/dxibeacon-v1.0)  
+  Product resources and technical documentation for the DX iBeacon series.
+
