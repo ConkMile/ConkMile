@@ -1,26 +1,57 @@
 
+# ConkMile 产品与技术资料
 
-# Welcome to ConkMile
+欢迎访问 ConkMile GitHub。
 
-ConkMile specializes in IoT wireless modules and connectivity solutions. We provide developers with product documentation, technical resources, development guides, and support to help bring their projects from concept to reality.
+ConkMile 专注于物联网无线连接产品及解决方案，致力于为用户和开发者提供产品资料、使用说明、开发资源与技术支持。
 
-Thank you for choosing ConkMile products. If you have any questions or need technical assistance, please contact our support team. We are committed to providing professional and timely support to help you get the most out of our products.
+本页面用于集中展示 ConkMile 的产品分类及对应资料入口。您可以根据产品类型查找所需型号，并进入相应的资料仓库，获取产品文档、使用教程、开发资料及常见问题说明。
 
-Your feedback and satisfaction matter to us.
+## 产品分类与资料入口
 
-## Contact Us
+### Mini 信标
 
-- 📧 Email: [manager@szdx-smart.com](mailto:manager@szdx-smart.com)
-- 💬 WhatsApp: +86 15798463070
-- 🌐 Website: [en.szdx-smart.com](https://en.szdx-smart.com/)
-- ▶️ YouTube: [ConkMile Official Channel](https://www.youtube.com/@DX-SMART)
+小型化蓝牙信标产品，适用于对设备尺寸有要求的应用场景。
 
----
+| 产品型号 | 资料入口 |
+|---|---|
+| CP27 | [查看产品资料](替换为该型号资料仓库链接) |
+| CP35 | [查看产品资料](替换为该型号资料仓库链接) |
 
-## Product Documentation
+### 长续航信标
 
-Browse our GitHub repositories to find product documentation, development resources, and technical guides.
+面向长时间运行需求的蓝牙信标产品。
 
-- [Android-DXibeacon-SDK](https://github.com/ConkMile/dxibeacon-v1.0)  
-  Product resources and technical documentation for the DX iBeacon series.
+| 产品型号 | 资料入口 |
+|---|---|
+| CP28 | [查看产品资料](替换为该型号资料仓库链接) |
+| CP33 | [查看产品资料](替换为该型号资料仓库链接) |
+
+### 超长续航信标
+
+面向更长续航需求的蓝牙信标产品。
+
+| 产品型号 | 资料入口 |
+|---|---|
+| CP39 | [查看产品资料](替换为该型号资料仓库链接) |
+
+### 网关套餐
+
+包含网关及相关配套产品的解决方案，具体资料请进入对应套餐文档查看。
+
+| 套餐名称 / 型号 | 资料入口 |
+|---|---|
+| CP29 | [查看套餐资料](替换为该套餐资料仓库链接) |
+| CP35 | [查看套餐资料](替换为该套餐资料仓库链接) |
+| CP32(T1) | [查看套餐资料](替换为该套餐资料仓库链接) |
+| CP34(T1) | [查看套餐资料](替换为该套餐资料仓库链接) |
+
+
+## 技术支持与售后服务
+
+如果您在产品使用、配置或开发过程中遇到问题，请联系 ConkMile 支持团队。为了便于排查，请尽量提供产品型号、使用场景、相关软件或固件版本，以及问题描述。
+
+- **技术支持 / 售后邮箱：** [manager@szdx-smart.com](mailto:manager@szdx-smart.com)
+- **WhatsApp：** +86 15798463070
+- **官方网站：** [en.szdx-smart.com](https://en.szdx-smart.com/)
 
