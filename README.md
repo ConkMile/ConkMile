@@ -8,28 +8,13 @@ This page provides an overview of ConkMile product categories and their correspo
 
 ## General Resources & Technical Documentation
 - [**Beacon Product Documentation**](https://github.com/ConkMile/Beacon-Product-Documentation):User manuals, configuration guides, FAQs, and video tutorials for various Beacon models
+  
 
 - [**Android SDK**](https://github.com/ConkMile/dxibeacon-v1.0):Android SDK packages, integration guides, Demo examples, and related development resources
 
 - [**Certificates & Test Reports**](https://github.com/ConkMile/Certificates):Product certification documents, Declarations of Conformity (DoC), RoHS documents, and related test reports
 
 > Note: Documentation availability may vary by product model. Please visit the corresponding product documentation repository for specific resources.
-
-## Product Categories & Documentation
-
-### Mini Beacons
-
-Compact Bluetooth Beacon products designed for applications where device size is an important consideration.
-
-| Mini Beacons |  |  |
-|---|---|---|
-| [CP27]() | [CP35]() | [View Product Documentation](Replace with the documentation repository link) |
-
-### Long Battery Life Beacons
-
-### Ultra-Long Battery Life Beacons
-
-### Gateway Bundles
 
 ## Technical Support & After-Sales Service
 
