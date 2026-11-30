@@ -27,31 +27,9 @@ Compact Bluetooth Beacon products designed for applications where device size is
 
 ### Long Battery Life Beacons
 
-Bluetooth Beacon products designed for applications requiring extended operating time.
-
-| Product Model | Documentation |
-|---|---|
-| CP28 | [View Product Documentation](Replace with the documentation repository link) |
-| CP33 | [View Product Documentation](Replace with the documentation repository link) |
-
 ### Ultra-Long Battery Life Beacons
 
-Bluetooth Beacon products designed for applications requiring an even longer battery life.
-
-| Product Model | Documentation |
-|---|---|
-| CP39 | [View Product Documentation](Replace with the documentation repository link) |
-
 ### Gateway Bundles
-
-Solutions that include gateways and related accessories. Please refer to the corresponding bundle documentation for detailed information.
-
-| Bundle Name / Model | Documentation |
-|---|---|
-| CP29 | [View Bundle Documentation](Replace with the bundle documentation repository link) |
-| CP35 | [View Bundle Documentation](Replace with the bundle documentation repository link) |
-| CP32 (T1) | [View Bundle Documentation](Replace with the bundle documentation repository link) |
-| CP34 (T1) | [View Bundle Documentation](Replace with the bundle documentation repository link) |
 
 ## Technical Support & After-Sales Service
 
