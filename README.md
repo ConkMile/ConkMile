@@ -6,7 +6,6 @@ ConkMile specializes in IoT wireless connectivity products and solutions. We are
 
 This page serves as a central directory for ConkMile products and technical resources. You can browse products by category, access documentation for specific models, and find development resources, certification documents, and technical support.
 
----
 
 ## General Resources & Technical Documentation
 
@@ -20,12 +19,10 @@ This page serves as a central directory for ConkMile products and technical reso
 | **Gateway Bundles** | [CP34 (T1)](替换为CP34-T1资料链接) |
 
 
-- **[Android SDK Repository](https://github.com/ConkMile/dxibeacon-v1.0)** ：SDK Libraries、Sample Code & Demo、Development Guides、API Reference、Communication Protocols
-
-Access Android SDK development resources for integrating and developing applications with ConkMile Beacon products.
+### **[Android SDK Repository](https://github.com/ConkMile/dxibeacon-v1.0)** ：SDK Libraries、Sample Code & Demo、Development Guides、API Reference、Communication Protocols
 
 
-- **[Certificates & Test Reports](https://github.com/ConkMile/Certificates)**：CE、FCC、KC、ROHS and related test reports
+### **[Certificates & Test Reports](https://github.com/ConkMile/Certificates)**：CE、FCC、KC、ROHS and related test reports
 
 
 ---
