@@ -7,12 +7,9 @@ ConkMile specializes in IoT wireless connectivity products and solutions. We are
 This page provides an overview of ConkMile product categories and their corresponding documentation resources. You can browse products by category, find the model you need, and access the relevant documentation repositories for product manuals, user guides, development resources, and FAQs.
 
 ## General Resources & Technical Documentation
-
-| Resource Category | Description | Resource Link |
-|---|---|---|
-| **Android SDK** | Android SDK packages, integration guides, Demo examples, and related development resources | [Android SDK Repository](https://github.com/ConkMile/dxibeacon-v1.0) |
-| **Beacon Product Documentation** | User manuals, configuration guides, FAQs, and video tutorials for various Beacon models | [Beacon Documentation](https://github.com/ConkMile/Beacon-Product-Documentation) |
-| **Certificates & Test Reports** | Product certification documents, Declarations of Conformity (DoC), RoHS documents, and related test reports | [Certificates & Test Reports](https://github.com/ConkMile/Certificates) |
+[**Beacon Product Documentation**](https://github.com/ConkMile/Beacon-Product-Documentation):User manuals, configuration guides, FAQs, and video tutorials for various Beacon models
+[**Android SDK**](https://github.com/ConkMile/dxibeacon-v1.0):Android SDK packages, integration guides, Demo examples, and related development resources
+[**Certificates & Test Reports**](https://github.com/ConkMile/Certificates):Product certification documents, Declarations of Conformity (DoC), RoHS documents, and related test reports
 
 > Note: Documentation availability may vary by product model. Please visit the corresponding product documentation repository for specific resources.
 
