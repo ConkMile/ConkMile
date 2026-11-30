@@ -9,7 +9,7 @@ This page serves as a central directory for ConkMile products and technical reso
 
 ## General Resources & Technical Documentation
 
-- **[Beacon Product Documentation](https://github.com/ConkMile/Beacon-Product-Documentation)** ：User manuals, configuration guides, FAQs, and video tutorials for various Beacon models
+### **[Beacon Product Documentation](https://github.com/ConkMile/Beacon-Product-Documentation)** ：User manuals, configuration guides, FAQs, and video tutorials for various Beacon models
   
 | Product Category | Available Models |
 |---|---|
