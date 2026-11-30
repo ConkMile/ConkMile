@@ -10,14 +10,8 @@ This page serves as a central directory for ConkMile products and technical reso
 
 ## General Resources & Technical Documentation
 
-### 1. Beacon Product Documentation
-
-- **[Beacon Product Documentation](https://github.com/ConkMile/Beacon-Product-Documentation)**
-
-Access user manuals, configuration guides, FAQs, and video tutorials for ConkMile Beacon products.
-
-**Product Categories & Documentation:**
-
+- **[Beacon Product Documentation](https://github.com/ConkMile/Beacon-Product-Documentation)** ：User manuals, configuration guides, FAQs, and video tutorials for various Beacon models
+- 
 | Product Category | Available Models |
 |---|---|
 | **Mini Beacons** | [CP27](替换为CP27资料链接) · [CP35](替换为CP35资料链接) |
@@ -25,35 +19,14 @@ Access user manuals, configuration guides, FAQs, and video tutorials for ConkMil
 | **Ultra-Long Battery Life Beacons** | [CP39](替换为CP39资料链接) |
 | **Gateway Bundles** | [CP34 (T1)](替换为CP34-T1资料链接) |
 
-Please click the corresponding product model to access its documentation and resources.
 
-### 2. Android SDK
-
-- **[Android SDK Repository](https://github.com/ConkMile/dxibeacon-v1.0)**
+- **[Android SDK Repository](https://github.com/ConkMile/dxibeacon-v1.0)** ：SDK Libraries、Sample Code & Demo、Development Guides、API Reference、Communication Protocols
 
 Access Android SDK development resources for integrating and developing applications with ConkMile Beacon products.
 
-The repository includes:
 
-1. **SDK Libraries:** Android SDK packages and AAR library files.
-2. **Sample Code & Demo:** Example source code and demo applications for integration, testing, and reference.
-3. **Development Guides:** SDK integration guides, setup instructions, and development documentation.
-4. **API Reference:** API documentation, interface descriptions, and usage instructions.
-5. **Communication Protocols:** Protocol specifications and related technical documentation.
+- **[Certificates & Test Reports](https://github.com/ConkMile/Certificates)**：CE、FCC、KC、ROHS and related test reports
 
-### 3. Certificates & Test Reports
-
-- **[Certificates & Test Reports](https://github.com/ConkMile/Certificates)**
-
-Access product certification documents and compliance-related resources, including:
-
-- FCC Certification
-- CE / EU Declaration of Conformity (DoC)
-- RoHS Documents
-- KC Certification
-- Product Test Reports
-
-Document availability may vary by product model. Please refer to the corresponding files in the repository.
 
 ---
 
