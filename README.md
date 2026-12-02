@@ -4,9 +4,6 @@ Welcome to ConkMile GitHub.
 
 ConkMile specializes in IoT wireless connectivity products and solutions. We are committed to providing users and developers with product documentation, user guides, development resources, and technical support.
 
-This page serves as a central directory for ConkMile products and technical resources. You can browse products by category, access documentation for specific models, and find development resources, certification documents, and technical support.
-
-
 ## General Resources & Technical Documentation
 
 ### **[Beacon Product Documentation](https://github.com/ConkMile/Beacon-Product-Documentation)** ：User manuals, configuration guides, FAQs, and video tutorials for various Beacon models
