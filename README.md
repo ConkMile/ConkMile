@@ -11,9 +11,9 @@ ConkMile specializes in IoT wireless connectivity products and solutions. We are
 | Product Category | Available Models |
 |---|---|
 | **Mini Beacons** | [CP27](https://github.com/ConkMile/Beacon-Product-Documentation) · [CP35](https://github.com/ConkMile/Beacon-Product-Documentation/tree/main/CP35) |
-| **Long Battery Life Beacons** | [CP28](https://github.com/ConkMile/Beacon-Product-Documentation) · [CP33](https://github.com/ConkMile/Beacon-Product-Documentation) |
+| **Long Battery Life Beacons** | [CP28](https://github.com/ConkMile/Beacon-Product-Documentation) · [CP33](https://github.com/ConkMile/Beacon-Product-Documentation)· [CP29](https://github.com/ConkMile/Beacon-Product-Documentation) |
 | **Ultra-Long Battery Life Beacons** | [CP39](https://github.com/ConkMile/Beacon-Product-Documentation) |
-| **Gateway & Beacon Kits** | [CP34 (T1)](https://github.com/ConkMile/Beacon-Product-Documentation) |
+| **Gateway & Beacon Kits** |[CP32](https://github.com/ConkMile/Beacon-Product-Documentation) ·  [CP34 (T1)](https://github.com/ConkMile/Beacon-Product-Documentation) |
 
 
 ### **[Android SDK Repository](https://github.com/ConkMile/dxibeacon-v1.0)** ：SDK Libraries、Sample Code & Demo、Development Guides、API Reference、Communication Protocols
